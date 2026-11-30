@@ -1,0 +1,39 @@
+
+# Dependencies
+/vendor/
+
+# Drupal core and contributed packages
+/web/core/
+/web/modules/contrib/
+/web/profiles/contrib/
+/web/themes/contrib/
+/web/libraries/
+
+# Drupal generated files
+/web/sites/*/files/
+/web/sites/*/private/
+
+# Local Drupal settings
+/web/sites/*/settings.php
+/web/sites/*/settings.local.php
+/web/sites/*/services.yml
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
